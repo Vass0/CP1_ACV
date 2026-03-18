@@ -1,0 +1,57 @@
+# Pipeline de Detecção e Contagem de Objetos
+
+## Descrição
+Este projeto implementa um pipeline de visão computacional utilizando Python e OpenCV para detectar e contar objetos em uma imagem.
+
+## Objetivo
+Construir um fluxo completo de processamento de imagem, passando por etapas de pré-processamento, segmentação, detecção e análise.
+
+## Etapas do Pipeline
+1. Carregamento da imagem
+2. Conversão para escala de cinza
+3. Exibição do histograma
+4. Segmentação utilizando o método de Otsu
+5. Aplicação de operação morfológica
+6. Detecção de contornos
+7. Desenho de bounding boxes
+8. Contagem dos objetos detectados
+
+## Tecnologias Utilizadas
+- Python
+- OpenCV
+- NumPy
+- Matplotlib
+
+## Como Executar o Projeto
+
+1. Instale as bibliotecas necessárias:
+pip install opencv-python numpy matplotlib
+
+
+2. Certifique-se de que a imagem está no caminho correto:
+C:\Users\labsfiap\CP1\pexels-photo-289740.jpeg
+
+3. Execute o código:
+python main.py
+
+
+
+## Parte Conceitual
+
+**1. Por que converter para escala de cinza?**  
+Reduz a complexidade da imagem, mantendo apenas a intensidade dos pixels e facilitando o processamento.
+
+**2. O que o histograma revela?**  
+Mostra a distribuição dos níveis de intensidade, permitindo analisar contraste e iluminação.
+
+**3. Por que usar morfologia?**  
+Para remover ruídos e melhorar a segmentação, garantindo uma detecção mais precisa.
+
+**4. Aplicação real**  
+Pode ser utilizado em contagem de produtos na indústria, controle de qualidade e análise de imagens médicas.
+
+## Observações
+Foi utilizado um filtro de área mínima para eliminar pequenos ruídos e melhorar a precisão da contagem.
+
+## Resultado Esperado
+O sistema deve detectar os objetos presentes na imagem, desenhar bounding boxes ao redor deles e exibir a quantidade total detectada.
